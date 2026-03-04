@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+
+<body style="  margin:0; height:100vh; display:flex; justify-content:center; align-items:center;">
+
+    <div style="width: 400px;  height: 200px; padding: 15px; background: linear-gradient(45deg, #087583, #05b405); border-radius: 12px; text-align: center;">
+         
+        <div style="text-align: center;">
+    
+            <div style="margin: 20px 0px;">
+                <input id="login" 
+                    style="padding: 10px; border-radius: 8px; width: 100%; box-sizing: border-box;"  
+                    type="text" 
+                    placeholder="login"/>
+            </div>
+
+            <div style="margin: 20px 0px;">
+                <input id="password" 
+                    style="padding: 10px; border-radius: 8px; width: 100%; box-sizing: border-box;" 
+                    type="password" 
+                    placeholder="parol"/>
+            </div>
+
+            <button 
+                style="width: 100%; height: 35px; border-radius: 8px; box-sizing: border-box; cursor: pointer;" 
+                onclick="login()">
+                KIRISH
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="./login.js"></script>
+</body>
+</html>

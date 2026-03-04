@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Tolovlar</title>
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+
+<body style="margin:0; font-family:Arial, sans-serif;">
+
+<div style="display:flex;">
+
+    <div style="border:2px solid black; height:100vh; padding:40px; width:300px; text-align:center; background: linear-gradient(45deg, #000000, #1eff00);">
+
+        <img src="../images/rasm.jpg"
+             style="width:200px; height:200px; border-radius:50%; object-fit:cover;">
+
+        <div style="margin-top:80px;">
+
+            <div style="margin-bottom:15px;">
+                <button onclick="navigateAdmin()" style="width:200px; padding:12px; border:none; border-radius:8px;font-size:16px; font-weight:bold; background: linear-gradient(45deg, #6c0f0f, #053557);">
+                    Adminlar
+                </button>
+            </div>
+
+            <div style="margin-bottom:15px;">
+                <button onclick="navigateClients()" style="width:200px; padding:12px; border:none; border-radius:8px; font-size:16px; font-weight:bold; background: linear-gradient(45deg, #6c0f0f, #053557);">
+                    Klientlar
+                </button>
+            </div>
+
+            <div style="margin-bottom:15px;">
+                <button onclick="navigateDebts()" style="width:200px; padding:12px; border:none; border-radius:8px; font-size:16px; font-weight:bold; background: linear-gradient(45deg, #6c0f0f, #053557);">
+                    Qarzlar
+                </button>
+            </div>
+
+            <div>
+                <button onclick="navigatePayments()" style="width:200px; padding:12px; border:none; border-radius:8px; font-size:16px; font-weight:bold; background: linear-gradient(45deg, #6c0f0f, #053557);">
+                    Tolovlar tarixi
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+ 
+    <div style="border:2px solid black; flex:1; padding:20px;">
+        <h1>Tolovlar</h1>
+
+
+               <div id="payments">
+                 
+               </div>
+
+
+
+
+    </div>
+
+</div>
+
+<script src="./payments.js"></script>
+<script src="../app.js"></script>
+
+</body>
+</html>
